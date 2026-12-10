@@ -1,6 +1,6 @@
 {
  "title": "Winterplan 26/27",
- "version": "2026-12-06 v2",
+ "version": "2026-12-10 v3",
  "goals": [
   "FTP ≥ 278 W (4,0 W/kg) – Test Mi 27.1.",
   "5 km unter 20:00 – Test So 24.1.",
@@ -38,7 +38,7 @@
    ],
    [
     "Schwelle",
-    "4:20–4:30 /km"
+    "4:15–4:20 /km (LT 4:14 · 181 bpm)"
    ],
    [
     "5k-Ziel",
@@ -88,7 +88,7 @@
      "date": "2026-12-11",
      "type": "run",
      "title": "Schwelle 3 × 8 min",
-     "detail": "15 min einlaufen. 3 × 8 min @ 4:25–4:30 /km, 2 min Trab. 10 min auslaufen.",
+     "detail": "15 min einlaufen. 3 × 8 min @ 4:15–4:20 /km, 2 min Trab. 10 min auslaufen.",
      "alt": "Laufband (1 % Steigung) oder gleiche Belastung auf der Rolle."
     },
     {
@@ -329,7 +329,7 @@
      "date": "2027-01-08",
      "type": "run",
      "title": "Schwelle 4 × 7 min",
-     "detail": "15 min einlaufen. 4 × 7 min @ 4:15–4:20 /km, 2 min Trab. 10 min auslaufen.",
+     "detail": "15 min einlaufen. 4 × 7 min @ 4:10–4:15 /km, 2 min Trab. 10 min auslaufen.",
      "alt": "Laufband (1 % Steigung) oder gleiche Belastung auf der Rolle."
     },
     {
