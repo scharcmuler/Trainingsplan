@@ -1,506 +1,506 @@
 {
-  "title": "Winterplan 26/27",
-  "version": "2026-12-21 v10",
-  "goals": [
-    "5 km unter 20:00 – Test So 24.1.",
-    "FTP-Ramp ≥ 278 W (4,0 W/kg) – Test Mi 27.1.",
-    "Gewicht halten (~69–70 kg), Protein ~140 g/Tag"
+ "title": "Winterplan 26/27",
+ "version": "2026-12-22 v11",
+ "goals": [
+  "5 km unter 20:00 – Test So 24.1.",
+  "FTP-Ramp ≥ 278 W (4,0 W/kg) – Test Mi 27.1.",
+  "Gewicht halten (~69–70 kg), Protein ~140 g/Tag"
+ ],
+ "rules": [
+  "Woche: Mo Gym A · Di frei/Schwimmen · Mi Rad hart · Do Gym B · Fr frei · Sa Lauf hart · So lang.",
+  "Jede harte Einheit liegt ≥ 48 h nach einem Beintraining.",
+  "Rad-Ziele in % FTP – aktuell 260 W, nach dem Check am 22.12. ggf. anpassen.",
+  "Lauf-Paces: LT aktualisiert am 19.12. – nächster Check Silvesterlauf (31.12.).",
+  "HRV „Niedrig“ oder schlecht geschlafen: Intervalle 5 % leichter.",
+  "Belastungsfokus: leicht aerob fehlt → Fr Rolle locker, lange Einheiten wirklich locker halten.",
+  "Harte Rad-Einheit nach der Arbeit: vorher essen, Gel zum Start."
+ ],
+ "zones": {
+  "bike": [
+   [
+    "Locker / lang",
+    "55–70 % · 145–180 W"
+   ],
+   [
+    "Sweet Spot",
+    "88–92 % · 230–240 W"
+   ],
+   [
+    "Schwelle",
+    "95–100 % · 245–260 W"
+   ],
+   [
+    "VO2max",
+    "106–112 % · 275–290 W"
+   ]
   ],
-  "rules": [
-    "Woche: Mo Gym A · Di frei/Schwimmen · Mi Rad hart · Do Gym B · Fr frei · Sa Lauf hart · So lang.",
-    "Jede harte Einheit liegt ≥ 48 h nach einem Beintraining.",
-    "Rad-Ziele in % FTP – aktuell 260 W, nach dem Check am 22.12. ggf. anpassen.",
-    "Lauf-Paces: LT aktualisiert am 19.12. – nächster Check Silvesterlauf (31.12.).",
-    "HRV „Niedrig“ oder schlecht geschlafen: Intervalle 5 % leichter.",
-    "Harte Rad-Einheit nach der Arbeit: vorher essen, Gel zum Start."
+  "run": [
+   [
+    "Locker / Long Run",
+    "ca. 6:00 /km · Puls 135–150, max. 155"
+   ],
+   [
+    "Schwelle (LT)",
+    "4:18–4:22 /km · 180 bpm · ~365 W"
+   ],
+   [
+    "5k-Ziel",
+    "3:55–4:00 /km"
+   ]
   ],
-  "zones": {
-    "bike": [
-      [
-        "Locker / lang",
-        "55–70 % · 145–180 W"
-      ],
-      [
-        "Sweet Spot",
-        "88–92 % · 230–240 W"
-      ],
-      [
-        "Schwelle",
-        "95–100 % · 245–260 W"
-      ],
-      [
-        "VO2max",
-        "106–112 % · 275–290 W"
-      ]
-    ],
-    "run": [
-      [
-        "Locker / Long Run",
-        "ca. 6:00 /km · Puls 135–150, max. 155"
-      ],
-      [
-        "Schwelle (LT)",
-        "4:18–4:22 /km · 180 bpm · ~365 W"
-      ],
-      [
-        "5k-Ziel",
-        "3:55–4:00 /km"
-      ]
-    ],
-    "note": "Basis: FTP 260 W (vorläufig). Lauf-LT 19.12.: 4:19 /km, 180 bpm, 365 W. Garmin-Prognose 5k: 20:10."
-  },
-  "weeks": [
+  "note": "Basis: FTP 260 W (vorläufig). Lauf-LT 19.12.: 4:19 /km, 180 bpm, 365 W. Garmin-Prognose 5k: 20:10."
+ },
+ "weeks": [
+  {
+   "id": "w1",
+   "start": "2026-12-07",
+   "phase": "Aufbau 1",
+   "note": "Erledigt.",
+   "sessions": [
     {
-      "id": "w1",
-      "start": "2026-12-07",
-      "phase": "Aufbau 1",
-      "note": "Erledigt.",
-      "sessions": [
-        {
-          "id": "w1-mo",
-          "date": "2026-12-07",
-          "type": "gym",
-          "title": "Gym",
-          "detail": "Dein Ganzkörper-Workout wie gewohnt (Warm-up, Mobility, Vorlage)."
-        },
-        {
-          "id": "w1-di",
-          "date": "2026-12-08",
-          "type": "bike",
-          "title": "Sweet Spot 3 × 12 min",
-          "detail": "3 × 12 min Sweet Spot, 4 min locker."
-        },
-        {
-          "id": "w1-mi",
-          "date": "2026-12-09",
-          "type": "swim",
-          "title": "Schwimmen: Wasserlage",
-          "detail": "Technik. Optional, sonst Ruhetag.",
-          "optional": true
-        },
-        {
-          "id": "w1-do",
-          "date": "2026-12-10",
-          "type": "gym",
-          "title": "Gym",
-          "detail": "Dein Ganzkörper-Workout wie gewohnt (Warm-up, Mobility, Vorlage)."
-        },
-        {
-          "id": "w1-fr",
-          "date": "2026-12-11",
-          "type": "run",
-          "title": "Schwelle 3 × 8 min",
-          "detail": "3 × 8 min @ 4:15–4:20 /km, 2 min Trab."
-        },
-        {
-          "id": "w1-sa",
-          "date": "2026-12-12",
-          "type": "rest",
-          "title": "Frei",
-          "detail": "Ruhetag."
-        },
-        {
-          "id": "w1-so",
-          "date": "2026-12-13",
-          "type": "long",
-          "title": "Long Run oder Long Ride",
-          "detail": "Lauf: 70 min locker."
-        }
-      ]
+     "id": "w1-mo",
+     "date": "2026-12-07",
+     "type": "gym",
+     "title": "Gym",
+     "detail": "Dein Ganzkörper-Workout wie gewohnt (Warm-up, Mobility, Vorlage)."
     },
     {
-      "id": "w2",
-      "start": "2026-12-14",
-      "phase": "Aufbau 2",
-      "note": "FTP in Zwift und Garmin auf 260 W stellen. Samstag Garmin-Laktatschwellen-Test statt 5k all-out – der 5k-Check kommt beim Silvesterlauf.",
-      "sessions": [
-        {
-          "id": "w2-mo",
-          "date": "2026-12-14",
-          "type": "gym",
-          "title": "Gym",
-          "detail": "Dein Ganzkörper-Workout wie gewohnt (Warm-up, Mobility, Vorlage)."
-        },
-        {
-          "id": "w2-di",
-          "date": "2026-12-15",
-          "type": "bike",
-          "title": "VO2max (LOX)",
-          "detail": "Erledigt – Beine vom Gym + kein Essen + FTP zu hoch angesetzt."
-        },
-        {
-          "id": "w2-mi",
-          "date": "2026-12-16",
-          "type": "swim",
-          "title": "Schwimmen: Atmung",
-          "detail": "30–40 min. Beinschlag Seitlage mit Kopfdrehen, 6 Kicks – Armzug – Seitenwechsel. Optional, sonst Ruhetag.",
-          "optional": true
-        },
-        {
-          "id": "w2-do",
-          "date": "2026-12-17",
-          "type": "gym",
-          "title": "Gym B",
-          "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
-        },
-        {
-          "id": "w2-fr",
-          "date": "2026-12-18",
-          "type": "rest",
-          "title": "Frei",
-          "detail": "Ruhetag. Gut essen, früh schlafen."
-        },
-        {
-          "id": "w2-sa",
-          "date": "2026-12-19",
-          "type": "test",
-          "title": "Laktatschwellen-Test (Garmin)",
-          "detail": "Brustgurt, möglichst flache Strecke. Lauf starten → UP halten → Training → Laktatschwellen-Test, Anweisungen der Uhr folgen (~30–45 min, stufenweise bis an die Schwelle). Danach 10 min auslaufen.\nNeue LT-Werte an Claude schicken → Paces/Zonen werden angepasst."
-        },
-        {
-          "id": "w2-so",
-          "date": "2026-12-20",
-          "type": "long",
-          "title": "Long Run oder Long Ride",
-          "detail": "Lauf: 75 min locker (Puls 135–150).\nRad: 2:00 h @ 60–70 % FTP (155–180 W).",
-          "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
-        }
-      ]
+     "id": "w1-di",
+     "date": "2026-12-08",
+     "type": "bike",
+     "title": "Sweet Spot 3 × 12 min",
+     "detail": "3 × 12 min Sweet Spot, 4 min locker."
     },
     {
-      "id": "w3",
-      "start": "2026-12-21",
-      "phase": "Aufbau 3 · Weihnachten",
-      "note": "Diese Woche getauscht: Mo Gym B → Di Rad hart, Mi Schwimmen mit Kumpel, Do Gym A. Kein extra FTP-Test – die Di-Einheit ist der Check für 260 W.",
-      "sessions": [
-        {
-          "id": "w3-mo",
-          "date": "2026-12-21",
-          "type": "gym",
-          "title": "Gym B",
-          "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
-        },
-        {
-          "id": "w3-di",
-          "date": "2026-12-22",
-          "type": "bike",
-          "title": "VO2max 5 × 4 min (FTP-Check)",
-          "detail": "15 min einfahren. 5 × 4 min @ 106–110 % FTP (275–285 W), 3 min locker. 10 min ausfahren.\nCheck: 5. Intervall hart aber machbar → 260 passt. Locker durch → FTP 265–270. Einbruch → 250. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
-        },
-        {
-          "id": "w3-mi",
-          "date": "2026-12-23",
-          "type": "swim",
-          "title": "Schwimmen",
-          "detail": "Technik + locker, mit Kumpel. Nicht wieder 90 min Vollprogramm – max. ~60 min.",
-          "optional": true
-        },
-        {
-          "id": "w3-do",
-          "date": "2026-12-24",
-          "type": "gym",
-          "title": "Gym A",
-          "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)\nHeiligabend – falls Gym zu: Mi nach dem Schwimmen oder Fr."
-        },
-        {
-          "id": "w3-fr",
-          "date": "2026-12-25",
-          "type": "bike",
-          "title": "Rolle sehr locker",
-          "detail": "45–60 min @ 55–65 % FTP. Nur wenn du Lust hast.",
-          "optional": true
-        },
-        {
-          "id": "w3-sa",
-          "date": "2026-12-26",
-          "type": "run",
-          "title": "6 × 1 km",
-          "detail": "15 min einlaufen. 6 × 1 km @ 4:00–4:05 /km, 2 min Trab. 10 min auslaufen.",
-          "alt": "Laufband: 1 % Steigung."
-        },
-        {
-          "id": "w3-so",
-          "date": "2026-12-27",
-          "type": "long",
-          "title": "Long Run oder Long Ride",
-          "detail": "Lauf: 80 min locker (Puls 135–150).\nRad: 2:30 h @ 60–70 % FTP, darin 3 × 12 min @ 88–92 %.",
-          "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
-        }
-      ]
+     "id": "w1-mi",
+     "date": "2026-12-09",
+     "type": "swim",
+     "title": "Schwimmen: Wasserlage",
+     "detail": "Technik. Optional, sonst Ruhetag.",
+     "optional": true
     },
     {
-      "id": "w4",
-      "start": "2026-12-28",
-      "phase": "Silvesterlauf / Mallorca",
-      "note": "Do 31.12. Silvesterlauf 6 km = dein 5k-Check. Darum diese Woche Gym B am Mo und Rad hart am Di. Ab Fr 1.1. Mallorca: nur locker laufen.",
-      "sessions": [
-        {
-          "id": "w4-mo",
-          "date": "2026-12-28",
-          "type": "gym",
-          "title": "Gym B",
-          "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
-        },
-        {
-          "id": "w4-di",
-          "date": "2026-12-29",
-          "type": "bike",
-          "title": "VO2max 5 × 4 min",
-          "detail": "15 min einfahren. 5 × 4 min @ 106–110 % FTP, 3 min locker. 10 min ausfahren. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
-        },
-        {
-          "id": "w4-mi",
-          "date": "2026-12-30",
-          "type": "run",
-          "title": "Lockerer Lauf + Steigerungen",
-          "detail": "25–30 min ganz locker + 4 × 20 s Steigerung. Sonst Ruhetag.",
-          "optional": true
-        },
-        {
-          "id": "w4-do",
-          "date": "2026-12-31",
-          "type": "test",
-          "title": "Silvesterlauf 6 km",
-          "detail": "15 min einlaufen + 4 Steigerungen. Start bei ~4:00 /km, nicht schneller! Ab km 3 nach Gefühl, letzter km alles raus. Schnellste 5 km stehen danach in Garmin.\nVorher gut frühstücken, ~3 h Abstand."
-        },
-        {
-          "id": "w4-fr",
-          "date": "2027-01-01",
-          "type": "rest",
-          "title": "Neujahr",
-          "detail": "Frei. Anreise Mallorca."
-        },
-        {
-          "id": "w4-sa",
-          "date": "2027-01-02",
-          "type": "run",
-          "title": "Lauf locker (Mallorca)",
-          "detail": "40–50 min locker, Beine ausschütteln."
-        },
-        {
-          "id": "w4-so",
-          "date": "2027-01-03",
-          "type": "run",
-          "title": "Long Run (Mallorca)",
-          "detail": "60–70 min locker, gern hügelig."
-        }
-      ]
+     "id": "w1-do",
+     "date": "2026-12-10",
+     "type": "gym",
+     "title": "Gym",
+     "detail": "Dein Ganzkörper-Workout wie gewohnt (Warm-up, Mobility, Vorlage)."
     },
     {
-      "id": "w5",
-      "start": "2027-01-04",
-      "phase": "Mallorca / Wiedereinstieg",
-      "note": "Bis Mi 6.1. Urlaub, dann normaler Rhythmus.",
-      "sessions": [
-        {
-          "id": "w5-mo",
-          "date": "2027-01-04",
-          "type": "run",
-          "title": "Lauf locker (Mallorca)",
-          "detail": "45–60 min locker.",
-          "optional": true
-        },
-        {
-          "id": "w5-di",
-          "date": "2027-01-05",
-          "type": "rest",
-          "title": "Urlaub",
-          "detail": "Frei oder 30 min locker laufen.",
-          "optional": true
-        },
-        {
-          "id": "w5-mi",
-          "date": "2027-01-06",
-          "type": "rest",
-          "title": "Rückreise",
-          "detail": "Frei."
-        },
-        {
-          "id": "w5-do",
-          "date": "2027-01-07",
-          "type": "gym",
-          "title": "Gym A",
-          "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)\nErstes Gym nach dem Urlaub – Gewichte vorsichtig."
-        },
-        {
-          "id": "w5-fr",
-          "date": "2027-01-08",
-          "type": "rest",
-          "title": "Frei",
-          "detail": "Ruhetag."
-        },
-        {
-          "id": "w5-sa",
-          "date": "2027-01-09",
-          "type": "run",
-          "title": "Schwelle 4 × 7 min",
-          "detail": "15 min einlaufen. 4 × 7 min @ 4:18–4:22 /km, 2 min Trab. 10 min auslaufen.",
-          "alt": "Laufband: 1 % Steigung."
-        },
-        {
-          "id": "w5-so",
-          "date": "2027-01-10",
-          "type": "long",
-          "title": "Long Run oder Long Ride",
-          "detail": "Lauf: 80 min locker.\nRad: 2:15 h @ 60–70 % FTP, darin 2 × 15 min @ 88–92 %.",
-          "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
-        }
-      ]
+     "id": "w1-fr",
+     "date": "2026-12-11",
+     "type": "run",
+     "title": "Schwelle 3 × 8 min",
+     "detail": "3 × 8 min @ 4:15–4:20 /km, 2 min Trab."
     },
     {
-      "id": "w6",
-      "start": "2027-01-11",
-      "phase": "Peak",
-      "note": "Härteste Woche. Danach wird reduziert.",
-      "sessions": [
-        {
-          "id": "w6-mo",
-          "date": "2027-01-11",
-          "type": "gym",
-          "title": "Gym A",
-          "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)"
-        },
-        {
-          "id": "w6-di",
-          "date": "2027-01-12",
-          "type": "swim",
-          "title": "Schwimmen: Kraul am Stück",
-          "detail": "4–6 × 50 m Kraul. Optional, sonst Ruhetag.",
-          "optional": true
-        },
-        {
-          "id": "w6-mi",
-          "date": "2027-01-13",
-          "type": "bike",
-          "title": "VO2max 5 × 5 min",
-          "detail": "15 min einfahren. 5 × 5 min @ 106–110 % FTP, 3 min locker. 10 min ausfahren. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
-        },
-        {
-          "id": "w6-do",
-          "date": "2027-01-14",
-          "type": "gym",
-          "title": "Gym B",
-          "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
-        },
-        {
-          "id": "w6-fr",
-          "date": "2027-01-15",
-          "type": "rest",
-          "title": "Frei",
-          "detail": "Ruhetag."
-        },
-        {
-          "id": "w6-sa",
-          "date": "2027-01-16",
-          "type": "run",
-          "title": "5 × 1 km @ Zielpace",
-          "detail": "15 min einlaufen + 3 Steigerungen. 5 × 1 km @ 3:55–4:00 /km, 2:30 min Trab. 10 min auslaufen.",
-          "alt": "Laufband: 1 % Steigung, 15,2 km/h."
-        },
-        {
-          "id": "w6-so",
-          "date": "2027-01-17",
-          "type": "long",
-          "title": "Long Run oder Long Ride",
-          "detail": "Lauf: 90 min locker, die letzten 10 min zügig.\nRad: 2:45 h @ 60–70 % FTP, darin 2 × 20 min @ 88–92 %.",
-          "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
-        }
-      ]
+     "id": "w1-sa",
+     "date": "2026-12-12",
+     "type": "rest",
+     "title": "Frei",
+     "detail": "Ruhetag."
     },
     {
-      "id": "w7",
-      "start": "2027-01-18",
-      "phase": "Taper + 5k-Test",
-      "note": "Weniger Umfang, Intensität kurz drin. Sonntag: 5 km sub 20.",
-      "sessions": [
-        {
-          "id": "w7-mo",
-          "date": "2027-01-18",
-          "type": "gym",
-          "title": "Gym A",
-          "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)\nTaper: je Übung 1 Arbeitssatz weniger."
-        },
-        {
-          "id": "w7-di",
-          "date": "2027-01-19",
-          "type": "swim",
-          "title": "Schwimmen locker",
-          "detail": "30 min. Optional, sonst Ruhetag.",
-          "optional": true
-        },
-        {
-          "id": "w7-mi",
-          "date": "2027-01-20",
-          "type": "bike",
-          "title": "Kurz & scharf",
-          "detail": "15 min einfahren. 4 × 3 min @ 108 % FTP, 3 min locker. 10 min ausfahren."
-        },
-        {
-          "id": "w7-do",
-          "date": "2027-01-21",
-          "type": "gym",
-          "title": "Gym B",
-          "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nTaper: nur Oberkörper + Rumpf, keine Beine."
-        },
-        {
-          "id": "w7-fr",
-          "date": "2027-01-22",
-          "type": "run",
-          "title": "Schärfen 3 × 1 km",
-          "detail": "15 min einlaufen. 3 × 1 km @ 3:55 /km, 2 min Trab, danach 4 × 150 m flott. 10 min auslaufen.",
-          "alt": "Laufband: 1 % Steigung."
-        },
-        {
-          "id": "w7-sa",
-          "date": "2027-01-23",
-          "type": "rest",
-          "title": "Frei",
-          "detail": "Ruhetag. Beine hoch."
-        },
-        {
-          "id": "w7-so",
-          "date": "2027-01-24",
-          "type": "test",
-          "title": "TEST: 5 km sub 20",
-          "detail": "15 min einlaufen + 4 Steigerungen. 5 km @ 3:58–4:00 /km gleichmäßig. Erste 2 km nicht schneller! Letzter km: alles raus. Flach oder Bahn."
-        }
-      ]
-    },
-    {
-      "id": "w8",
-      "start": "2027-01-25",
-      "phase": "FTP-Test",
-      "note": "Fr 29.1. Trainingsauftakt Fußball.",
-      "sessions": [
-        {
-          "id": "w8-mo",
-          "date": "2027-01-25",
-          "type": "gym",
-          "title": "Gym B",
-          "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nVor dem Test bewusst B."
-        },
-        {
-          "id": "w8-di",
-          "date": "2027-01-26",
-          "type": "bike",
-          "title": "Rolle locker",
-          "detail": "40 min @ 60 % FTP + 3 × 1 min @ 105 %."
-        },
-        {
-          "id": "w8-mi",
-          "date": "2027-01-27",
-          "type": "test",
-          "title": "TEST: FTP Ramp",
-          "detail": "Gleicher Zwift-Ramp-Test wie am 11.11. (274 W) – nur so ist es vergleichbar. Ausgeschlafen, gut gegessen. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
-        },
-        {
-          "id": "w8-do",
-          "date": "2027-01-28",
-          "type": "gym",
-          "title": "Gym A",
-          "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)"
-        }
-      ]
+     "id": "w1-so",
+     "date": "2026-12-13",
+     "type": "long",
+     "title": "Long Run oder Long Ride",
+     "detail": "Lauf: 70 min locker."
     }
-  ]
+   ]
+  },
+  {
+   "id": "w2",
+   "start": "2026-12-14",
+   "phase": "Aufbau 2",
+   "note": "FTP in Zwift und Garmin auf 260 W stellen. Samstag Garmin-Laktatschwellen-Test statt 5k all-out – der 5k-Check kommt beim Silvesterlauf.",
+   "sessions": [
+    {
+     "id": "w2-mo",
+     "date": "2026-12-14",
+     "type": "gym",
+     "title": "Gym",
+     "detail": "Dein Ganzkörper-Workout wie gewohnt (Warm-up, Mobility, Vorlage)."
+    },
+    {
+     "id": "w2-di",
+     "date": "2026-12-15",
+     "type": "bike",
+     "title": "VO2max (LOX)",
+     "detail": "Erledigt – Beine vom Gym + kein Essen + FTP zu hoch angesetzt."
+    },
+    {
+     "id": "w2-mi",
+     "date": "2026-12-16",
+     "type": "swim",
+     "title": "Schwimmen: Atmung",
+     "detail": "30–40 min. Beinschlag Seitlage mit Kopfdrehen, 6 Kicks – Armzug – Seitenwechsel. Optional, sonst Ruhetag.",
+     "optional": true
+    },
+    {
+     "id": "w2-do",
+     "date": "2026-12-17",
+     "type": "gym",
+     "title": "Gym B",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
+    },
+    {
+     "id": "w2-fr",
+     "date": "2026-12-18",
+     "type": "rest",
+     "title": "Frei",
+     "detail": "Ruhetag. Gut essen, früh schlafen."
+    },
+    {
+     "id": "w2-sa",
+     "date": "2026-12-19",
+     "type": "test",
+     "title": "Laktatschwellen-Test (Garmin)",
+     "detail": "Brustgurt, möglichst flache Strecke. Lauf starten → UP halten → Training → Laktatschwellen-Test, Anweisungen der Uhr folgen (~30–45 min, stufenweise bis an die Schwelle). Danach 10 min auslaufen.\nNeue LT-Werte an Claude schicken → Paces/Zonen werden angepasst."
+    },
+    {
+     "id": "w2-so",
+     "date": "2026-12-20",
+     "type": "long",
+     "title": "Long Run oder Long Ride",
+     "detail": "Lauf: 75 min locker (Puls 135–150).\nRad: 2:00 h @ 60–70 % FTP (155–180 W).",
+     "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "start": "2026-12-21",
+   "phase": "Aufbau 3 · Weihnachten",
+   "note": "Diese Woche getauscht: Mo Gym B → Di Rad hart, Mi Schwimmen mit Kumpel, Do Gym A. Kein extra FTP-Test – die Di-Einheit ist der Check für 260 W.",
+   "sessions": [
+    {
+     "id": "w3-mo",
+     "date": "2026-12-21",
+     "type": "gym",
+     "title": "Gym B",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
+    },
+    {
+     "id": "w3-di",
+     "date": "2026-12-22",
+     "type": "bike",
+     "title": "VO2max 5 × 4 min (FTP-Check)",
+     "detail": "15 min einfahren. 5 × 4 min @ 106–110 % FTP (275–285 W), 3 min locker. 10 min ausfahren.\nCheck: 5. Intervall hart aber machbar → 260 passt. Locker durch → FTP 265–270. Einbruch → 250. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
+    },
+    {
+     "id": "w3-mi",
+     "date": "2026-12-23",
+     "type": "swim",
+     "title": "Schwimmen",
+     "detail": "Technik + locker, mit Kumpel. Nicht wieder 90 min Vollprogramm – max. ~60 min.",
+     "optional": true
+    },
+    {
+     "id": "w3-do",
+     "date": "2026-12-24",
+     "type": "gym",
+     "title": "Gym A",
+     "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)\nHeiligabend – falls Gym zu: Mi nach dem Schwimmen oder Fr."
+    },
+    {
+     "id": "w3-fr",
+     "date": "2026-12-25",
+     "type": "bike",
+     "title": "Rolle locker (Grundlage)",
+     "detail": "45–60 min @ 55–65 % FTP (145–170 W), Trittfrequenz 90+. Ganz locker – das füllt die leicht-aerobe Belastung auf."
+    },
+    {
+     "id": "w3-sa",
+     "date": "2026-12-26",
+     "type": "run",
+     "title": "6 × 1 km",
+     "detail": "15 min einlaufen. 6 × 1 km @ 4:00–4:05 /km, 2 min Trab. 10 min auslaufen.",
+     "alt": "Laufband: 1 % Steigung."
+    },
+    {
+     "id": "w3-so",
+     "date": "2026-12-27",
+     "type": "long",
+     "title": "Long Run oder Long Ride",
+     "detail": "Lauf: 80 min locker (Puls 135–150).\nRad: 2:30 h @ 60–70 % FTP, darin 3 × 12 min @ 88–92 %.",
+     "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "start": "2026-12-28",
+   "phase": "Silvesterlauf / Mallorca",
+   "note": "Do 31.12. Silvesterlauf 6 km = dein 5k-Check. Darum diese Woche Gym B am Mo und Rad hart am Di. Ab Fr 1.1. Mallorca: nur locker laufen.",
+   "sessions": [
+    {
+     "id": "w4-mo",
+     "date": "2026-12-28",
+     "type": "gym",
+     "title": "Gym B",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
+    },
+    {
+     "id": "w4-di",
+     "date": "2026-12-29",
+     "type": "bike",
+     "title": "VO2max 5 × 4 min",
+     "detail": "15 min einfahren. 5 × 4 min @ 106–110 % FTP, 3 min locker. 10 min ausfahren. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
+    },
+    {
+     "id": "w4-mi",
+     "date": "2026-12-30",
+     "type": "run",
+     "title": "Lockerer Lauf + Steigerungen",
+     "detail": "25–30 min ganz locker + 4 × 20 s Steigerung. Sonst Ruhetag.",
+     "optional": true
+    },
+    {
+     "id": "w4-do",
+     "date": "2026-12-31",
+     "type": "test",
+     "title": "Silvesterlauf 6 km",
+     "detail": "15 min einlaufen + 4 Steigerungen. Start bei ~4:00 /km, nicht schneller! Ab km 3 nach Gefühl, letzter km alles raus. Schnellste 5 km stehen danach in Garmin.\nVorher gut frühstücken, ~3 h Abstand."
+    },
+    {
+     "id": "w4-fr",
+     "date": "2027-01-01",
+     "type": "rest",
+     "title": "Neujahr",
+     "detail": "Frei. Anreise Mallorca."
+    },
+    {
+     "id": "w4-sa",
+     "date": "2027-01-02",
+     "type": "run",
+     "title": "Lauf locker (Mallorca)",
+     "detail": "40–50 min locker, Beine ausschütteln."
+    },
+    {
+     "id": "w4-so",
+     "date": "2027-01-03",
+     "type": "run",
+     "title": "Long Run (Mallorca)",
+     "detail": "60–70 min locker, gern hügelig."
+    }
+   ]
+  },
+  {
+   "id": "w5",
+   "start": "2027-01-04",
+   "phase": "Mallorca / Wiedereinstieg",
+   "note": "Bis Mi 6.1. Urlaub, dann normaler Rhythmus.",
+   "sessions": [
+    {
+     "id": "w5-mo",
+     "date": "2027-01-04",
+     "type": "run",
+     "title": "Lauf locker (Mallorca)",
+     "detail": "45–60 min locker.",
+     "optional": true
+    },
+    {
+     "id": "w5-di",
+     "date": "2027-01-05",
+     "type": "rest",
+     "title": "Urlaub",
+     "detail": "Frei oder 30 min locker laufen.",
+     "optional": true
+    },
+    {
+     "id": "w5-mi",
+     "date": "2027-01-06",
+     "type": "rest",
+     "title": "Rückreise",
+     "detail": "Frei."
+    },
+    {
+     "id": "w5-do",
+     "date": "2027-01-07",
+     "type": "gym",
+     "title": "Gym A",
+     "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)\nErstes Gym nach dem Urlaub – Gewichte vorsichtig."
+    },
+    {
+     "id": "w5-fr",
+     "date": "2027-01-08",
+     "type": "bike",
+     "title": "Rolle locker (Grundlage)",
+     "detail": "45–60 min @ 55–65 % FTP (145–170 W), Trittfrequenz 90+. Ganz locker – das füllt die leicht-aerobe Belastung auf."
+    },
+    {
+     "id": "w5-sa",
+     "date": "2027-01-09",
+     "type": "run",
+     "title": "Schwelle 4 × 7 min",
+     "detail": "15 min einlaufen. 4 × 7 min @ 4:18–4:22 /km, 2 min Trab. 10 min auslaufen.",
+     "alt": "Laufband: 1 % Steigung."
+    },
+    {
+     "id": "w5-so",
+     "date": "2027-01-10",
+     "type": "long",
+     "title": "Long Run oder Long Ride",
+     "detail": "Lauf: 80 min locker.\nRad: 2:15 h @ 60–70 % FTP, darin 2 × 15 min @ 88–92 %.",
+     "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
+    }
+   ]
+  },
+  {
+   "id": "w6",
+   "start": "2027-01-11",
+   "phase": "Peak",
+   "note": "Härteste Woche. Danach wird reduziert.",
+   "sessions": [
+    {
+     "id": "w6-mo",
+     "date": "2027-01-11",
+     "type": "gym",
+     "title": "Gym A",
+     "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)"
+    },
+    {
+     "id": "w6-di",
+     "date": "2027-01-12",
+     "type": "swim",
+     "title": "Schwimmen: Kraul am Stück",
+     "detail": "4–6 × 50 m Kraul. Optional, sonst Ruhetag.",
+     "optional": true
+    },
+    {
+     "id": "w6-mi",
+     "date": "2027-01-13",
+     "type": "bike",
+     "title": "VO2max 5 × 5 min",
+     "detail": "15 min einfahren. 5 × 5 min @ 106–110 % FTP, 3 min locker. 10 min ausfahren. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
+    },
+    {
+     "id": "w6-do",
+     "date": "2027-01-14",
+     "type": "gym",
+     "title": "Gym B",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
+    },
+    {
+     "id": "w6-fr",
+     "date": "2027-01-15",
+     "type": "bike",
+     "title": "Rolle locker (Grundlage)",
+     "detail": "45–60 min @ 55–65 % FTP (145–170 W), Trittfrequenz 90+. Ganz locker – das füllt die leicht-aerobe Belastung auf."
+    },
+    {
+     "id": "w6-sa",
+     "date": "2027-01-16",
+     "type": "run",
+     "title": "5 × 1 km @ Zielpace",
+     "detail": "15 min einlaufen + 3 Steigerungen. 5 × 1 km @ 3:55–4:00 /km, 2:30 min Trab. 10 min auslaufen.",
+     "alt": "Laufband: 1 % Steigung, 15,2 km/h."
+    },
+    {
+     "id": "w6-so",
+     "date": "2027-01-17",
+     "type": "long",
+     "title": "Long Run oder Long Ride",
+     "detail": "Lauf: 90 min locker, die letzten 10 min zügig.\nRad: 2:45 h @ 60–70 % FTP, darin 2 × 20 min @ 88–92 %.",
+     "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
+    }
+   ]
+  },
+  {
+   "id": "w7",
+   "start": "2027-01-18",
+   "phase": "Taper + 5k-Test",
+   "note": "Weniger Umfang, Intensität kurz drin. Sonntag: 5 km sub 20.",
+   "sessions": [
+    {
+     "id": "w7-mo",
+     "date": "2027-01-18",
+     "type": "gym",
+     "title": "Gym A",
+     "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)\nTaper: je Übung 1 Arbeitssatz weniger."
+    },
+    {
+     "id": "w7-di",
+     "date": "2027-01-19",
+     "type": "swim",
+     "title": "Schwimmen locker",
+     "detail": "30 min. Optional, sonst Ruhetag.",
+     "optional": true
+    },
+    {
+     "id": "w7-mi",
+     "date": "2027-01-20",
+     "type": "bike",
+     "title": "Kurz & scharf",
+     "detail": "15 min einfahren. 4 × 3 min @ 108 % FTP, 3 min locker. 10 min ausfahren."
+    },
+    {
+     "id": "w7-do",
+     "date": "2027-01-21",
+     "type": "gym",
+     "title": "Gym B",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nTaper: nur Oberkörper + Rumpf, keine Beine."
+    },
+    {
+     "id": "w7-fr",
+     "date": "2027-01-22",
+     "type": "run",
+     "title": "Schärfen 3 × 1 km",
+     "detail": "15 min einlaufen. 3 × 1 km @ 3:55 /km, 2 min Trab, danach 4 × 150 m flott. 10 min auslaufen.",
+     "alt": "Laufband: 1 % Steigung."
+    },
+    {
+     "id": "w7-sa",
+     "date": "2027-01-23",
+     "type": "rest",
+     "title": "Frei",
+     "detail": "Ruhetag. Beine hoch."
+    },
+    {
+     "id": "w7-so",
+     "date": "2027-01-24",
+     "type": "test",
+     "title": "TEST: 5 km sub 20",
+     "detail": "15 min einlaufen + 4 Steigerungen. 5 km @ 3:58–4:00 /km gleichmäßig. Erste 2 km nicht schneller! Letzter km: alles raus. Flach oder Bahn."
+    }
+   ]
+  },
+  {
+   "id": "w8",
+   "start": "2027-01-25",
+   "phase": "FTP-Test",
+   "note": "Fr 29.1. Trainingsauftakt Fußball.",
+   "sessions": [
+    {
+     "id": "w8-mo",
+     "date": "2027-01-25",
+     "type": "gym",
+     "title": "Gym B",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nVor dem Test bewusst B."
+    },
+    {
+     "id": "w8-di",
+     "date": "2027-01-26",
+     "type": "bike",
+     "title": "Rolle locker",
+     "detail": "40 min @ 60 % FTP + 3 × 1 min @ 105 %."
+    },
+    {
+     "id": "w8-mi",
+     "date": "2027-01-27",
+     "type": "test",
+     "title": "TEST: FTP Ramp",
+     "detail": "Gleicher Zwift-Ramp-Test wie am 11.11. (274 W) – nur so ist es vergleichbar. Ausgeschlafen, gut gegessen. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
+    },
+    {
+     "id": "w8-do",
+     "date": "2027-01-28",
+     "type": "gym",
+     "title": "Gym A",
+     "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)"
+    }
+   ]
+  }
+ ]
 }
