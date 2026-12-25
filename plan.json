@@ -1,14 +1,14 @@
 {
  "title": "Winterplan 26/27",
- "version": "2026-12-22 v11",
+ "version": "2026-12-25 v12",
  "goals": [
-  "5 km unter 20:00 – Test So 24.1.",
+  "5 km unter 20:00 – Test So 24.1. (Silvesterlauf ist kein sub-20-Versuch)",
   "FTP-Ramp ≥ 278 W (4,0 W/kg) – Test Mi 27.1.",
   "Gewicht halten (~69–70 kg), Protein ~140 g/Tag"
  ],
  "rules": [
   "Woche: Mo Gym A · Di frei/Schwimmen · Mi Rad hart · Do Gym B · Fr frei · Sa Lauf hart · So lang.",
-  "Jede harte Einheit liegt ≥ 48 h nach einem Beintraining.",
+  "Gym A (volle Beine) nur Montag – nie weniger als 72 h vor einem harten Lauf. Vor harten Läufen immer Gym B.",
   "Rad-Ziele in % FTP – aktuell 260 W, nach dem Check am 22.12. ggf. anpassen.",
   "Lauf-Paces: LT aktualisiert am 19.12. – nächster Check Silvesterlauf (31.12.).",
   "HRV „Niedrig“ oder schlecht geschlafen: Intervalle 5 % leichter.",
@@ -213,18 +213,17 @@
     {
      "id": "w3-sa",
      "date": "2026-12-26",
-     "type": "run",
-     "title": "6 × 1 km",
-     "detail": "15 min einlaufen. 6 × 1 km @ 4:00–4:05 /km, 2 min Trab. 10 min auslaufen.",
-     "alt": "Laufband: 1 % Steigung."
+     "type": "long",
+     "title": "Long Run",
+     "detail": "70 min locker (Puls 135–148). Hilft auch gegen den Muskelkater.\nGetauscht mit So: Muskelkater von Gym A am Do."
     },
     {
      "id": "w3-so",
      "date": "2026-12-27",
-     "type": "long",
-     "title": "Long Run oder Long Ride",
-     "detail": "Lauf: 80 min locker (Puls 135–150).\nRad: 2:30 h @ 60–70 % FTP, darin 3 × 12 min @ 88–92 %.",
-     "alt": "Lauf oder Rad – du entscheidest. Für sub 20 eher laufen."
+     "type": "run",
+     "title": "6 × 1 km",
+     "detail": "15 min einlaufen. 6 × 1 km @ 4:00–4:05 /km, 2 min Trab. 10 min auslaufen.\nNoch Muskelkater? Nur 5 Wiederholungen.",
+     "alt": "Laufband: 1 % Steigung."
     }
    ]
   },
@@ -232,36 +231,36 @@
    "id": "w4",
    "start": "2026-12-28",
    "phase": "Silvesterlauf / Mallorca",
-   "note": "Do 31.12. Silvesterlauf 6 km = dein 5k-Check. Darum diese Woche Gym B am Mo und Rad hart am Di. Ab Fr 1.1. Mallorca: nur locker laufen.",
+   "note": "Do 31.12. Silvesterlauf (~6,5 km, wellig) – kein sub-20-Versuch, einfach so schnell wie möglich. Davor Belastung bewusst runter. Ab Fr 1.1. Mallorca: nur locker laufen.",
    "sessions": [
     {
      "id": "w4-mo",
      "date": "2026-12-28",
      "type": "gym",
-     "title": "Gym B",
-     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite"
+     "title": "Gym B + Lauf mit Freundin",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nDanach ~5 km @ ~6:00 /km mit Freundin – locker, Puls < 145."
     },
     {
      "id": "w4-di",
      "date": "2026-12-29",
      "type": "bike",
-     "title": "VO2max 5 × 4 min",
-     "detail": "15 min einfahren. 5 × 4 min @ 106–110 % FTP, 3 min locker. 10 min ausfahren. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
+     "title": "Rolle kurz & knackig",
+     "detail": "15 min einfahren. 3 × 4 min @ 105 % FTP, 4 min locker. 10 min ausfahren. ~50 min – hält die Spritzigkeit, ohne müde zu machen. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
     },
     {
      "id": "w4-mi",
      "date": "2026-12-30",
-     "type": "run",
-     "title": "Lockerer Lauf + Steigerungen",
-     "detail": "25–30 min ganz locker + 4 × 20 s Steigerung. Sonst Ruhetag.",
+     "type": "rest",
+     "title": "Frei",
+     "detail": "Ruhetag vor dem Rennen. Optional 20 min ganz locker + 3 Steigerungen.",
      "optional": true
     },
     {
      "id": "w4-do",
      "date": "2026-12-31",
      "type": "test",
-     "title": "Silvesterlauf 6 km",
-     "detail": "15 min einlaufen + 4 Steigerungen. Start bei ~4:00 /km, nicht schneller! Ab km 3 nach Gefühl, letzter km alles raus. Schnellste 5 km stehen danach in Garmin.\nVorher gut frühstücken, ~3 h Abstand."
+     "title": "Silvesterlauf ~6,5 km",
+     "detail": "Race-Guide kommt vorher von Claude. Grob: 15 min einlaufen + 4 Steigerungen, nach Anstrengung statt Pace laufen, erste 2 km kontrolliert, bergauf Puls halten statt Tempo, letzter km alles raus.\nVorher gut frühstücken, ~3 h Abstand."
     },
     {
      "id": "w4-fr",
@@ -319,8 +318,8 @@
      "id": "w5-do",
      "date": "2027-01-07",
      "type": "gym",
-     "title": "Gym A",
-     "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)\nErstes Gym nach dem Urlaub – Gewichte vorsichtig."
+     "title": "Gym B",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nErstes Gym nach dem Urlaub – bewusst B, Samstag ist Qualität."
     },
     {
      "id": "w5-fr",
@@ -497,8 +496,8 @@
      "id": "w8-do",
      "date": "2027-01-28",
      "type": "gym",
-     "title": "Gym A",
-     "detail": "Gym A – Beine voll (2 Tage vor der Rad-Einheit). Warm-up ~10 min.\nBeinpresse 1 Aufwärm + 2 × 12\nAusfallschritte 2 × 12/Seite\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 2 × 10–12\nLatzug 2 × 10–12\nBizeps 2\nTrizeps 2\nAb Rollout 1 (bis Versagen)"
+     "title": "Gym B",
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nTag vor dem Fußball-Auftakt – bewusst B."
     }
    ]
   }
