@@ -1,6 +1,6 @@
 {
  "title": "Winterplan 26/27",
- "version": "2026-12-25 v12",
+ "version": "2026-12-26 v13",
  "goals": [
   "5 km unter 20:00 – Test So 24.1. (Silvesterlauf ist kein sub-20-Versuch)",
   "FTP-Ramp ≥ 278 W (4,0 W/kg) – Test Mi 27.1.",
@@ -12,7 +12,7 @@
   "Rad-Ziele in % FTP – aktuell 260 W, nach dem Check am 22.12. ggf. anpassen.",
   "Lauf-Paces: LT aktualisiert am 19.12. – nächster Check Silvesterlauf (31.12.).",
   "HRV „Niedrig“ oder schlecht geschlafen: Intervalle 5 % leichter.",
-  "Belastungsfokus: leicht aerob fehlt → Fr Rolle locker, lange Einheiten wirklich locker halten.",
+  "Belastungsfokus: anaerob knapp → Steigerungen nach lockeren Läufen, kurze Sprints auf der Rolle. Lange Einheiten wirklich locker.",
   "Harte Rad-Einheit nach der Arbeit: vorher essen, Gel zum Start."
  ],
  "zones": {
@@ -238,14 +238,14 @@
      "date": "2026-12-28",
      "type": "gym",
      "title": "Gym B + Lauf mit Freundin",
-     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nDanach ~5 km @ ~6:00 /km mit Freundin – locker, Puls < 145."
+     "detail": "Gym B – Oberkörper-Fokus, Beine leicht (2 Tage vor dem harten Lauf). Warm-up ~10 min.\nBeinbeuger 2 × 10–12\nAdduktoren 2 × 12 (keine Beinpresse, keine Ausfallschritte)\nSchulterdrücken 1 Aufwärm + 2 × 12\nBrustpresse 2 × 12\nRudern 3 × 10\nLatzug 3 × 10\nBizeps 2\nTrizeps 2\nAb Rollout 1\nPallof Press 2 × 10/Seite\nDanach ~5 km @ ~6:00 /km mit Freundin – locker, Puls < 145. Am Ende 6 × 20 s Steigerung (fast Sprint), locker zurückgehen."
     },
     {
      "id": "w4-di",
      "date": "2026-12-29",
      "type": "bike",
      "title": "Rolle kurz & knackig",
-     "detail": "15 min einfahren. 3 × 4 min @ 105 % FTP, 4 min locker. 10 min ausfahren. ~50 min – hält die Spritzigkeit, ohne müde zu machen. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
+     "detail": "15 min einfahren. 3 × 4 min @ 105 % FTP, 4 min locker. Dann 4 × 30 s @ ~150 % FTP, 2 min locker. 10 min ausfahren. ~55 min – Opener fürs Rennen. Vorher 1–2 h eine Kleinigkeit mit Kohlenhydraten, Gel zum Start."
     },
     {
      "id": "w4-mi",
@@ -325,8 +325,8 @@
      "id": "w5-fr",
      "date": "2027-01-08",
      "type": "bike",
-     "title": "Rolle locker (Grundlage)",
-     "detail": "45–60 min @ 55–65 % FTP (145–170 W), Trittfrequenz 90+. Ganz locker – das füllt die leicht-aerobe Belastung auf."
+     "title": "Rolle locker + Sprints",
+     "detail": "45–60 min @ 55–65 % FTP (145–170 W), Trittfrequenz 90+. In der Mitte 4 × 15 s Sprint, 3 min locker dazwischen."
     },
     {
      "id": "w5-sa",
@@ -385,8 +385,8 @@
      "id": "w6-fr",
      "date": "2027-01-15",
      "type": "bike",
-     "title": "Rolle locker (Grundlage)",
-     "detail": "45–60 min @ 55–65 % FTP (145–170 W), Trittfrequenz 90+. Ganz locker – das füllt die leicht-aerobe Belastung auf."
+     "title": "Rolle locker + Sprints",
+     "detail": "45–60 min @ 55–65 % FTP (145–170 W), Trittfrequenz 90+. In der Mitte 4 × 15 s Sprint, 3 min locker dazwischen."
     },
     {
      "id": "w6-sa",
