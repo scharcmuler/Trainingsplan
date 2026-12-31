@@ -1,6 +1,6 @@
 {
  "title": "Winterplan 26/27",
- "version": "2026-12-27 v14",
+ "version": "2026-12-31 v15",
  "goals": [
   "5 km unter 20:00 – Test So 24.1. (Silvesterlauf ist kein sub-20-Versuch)",
   "FTP-Ramp ≥ 278 W (4,0 W/kg) – Test Mi 27.1.",
@@ -10,7 +10,7 @@
   "Woche: Mo Gym A · Di frei/Schwimmen · Mi Rad hart · Do Gym B · Fr frei · Sa Lauf hart · So lang.",
   "Gym A (volle Beine) nur Montag – nie weniger als 72 h vor einem harten Lauf. Vor harten Läufen immer Gym B.",
   "Rad-Ziele in % FTP – aktuell 260 W, nach dem Check am 22.12. ggf. anpassen.",
-  "Lauf-Paces: LT aktualisiert am 27.12. 5k-Test: Ziel sub 20, gleichmäßig 3:58–4:00 – mehr nur im letzten km.",
+  "Lauf-Paces: LT aktualisiert am 31.12. 5k-Test: Ziel sub 20, gleichmäßig 3:58–4:00 – mehr nur im letzten km.",
   "HRV „Niedrig“ oder schlecht geschlafen: Intervalle 5 % leichter.",
   "Belastungsfokus: anaerob knapp → Steigerungen nach lockeren Läufen, kurze Sprints auf der Rolle. Lange Einheiten wirklich locker.",
   "Harte Rad-Einheit nach der Arbeit: vorher essen, Gel zum Start."
@@ -41,14 +41,14 @@
    ],
    [
     "Schwelle (LT)",
-    "4:12–4:16 /km · 180 bpm · ~377 W"
+    "4:10 /km · 181 bpm · ~377 W"
    ],
    [
     "5k-Ziel",
     "3:55–4:00 /km"
    ]
   ],
-  "note": "Basis: FTP 260 W (vorläufig). Lauf-LT 27.12.: 4:14 /km, 180 bpm, 377 W. Garmin-Prognose 5k: 19:36."
+  "note": "Basis: FTP 260 W (vorläufig). Lauf-LT 31.12.: 4:10 /km, 181 bpm, 377 W. Garmin-Prognose 5k: 19:21."
  },
  "weeks": [
   {
@@ -333,7 +333,7 @@
      "date": "2027-01-09",
      "type": "run",
      "title": "Schwelle 4 × 7 min",
-     "detail": "15 min einlaufen. 4 × 7 min @ 4:12–4:16 /km, 2 min Trab. 10 min auslaufen.",
+     "detail": "15 min einlaufen. 4 × 7 min @ 4:08–4:12 /km, 2 min Trab. 10 min auslaufen.",
      "alt": "Laufband: 1 % Steigung."
     },
     {
@@ -393,7 +393,7 @@
      "date": "2027-01-16",
      "type": "run",
      "title": "5 × 1 km @ Zielpace",
-     "detail": "15 min einlaufen + 3 Steigerungen. 5 × 1 km @ 3:55–4:00 /km, 2:30 min Trab. 10 min auslaufen.",
+     "detail": "15 min einlaufen + 3 Steigerungen. 5 × 1 km @ 3:52–3:57 /km, 2:30 min Trab. 10 min auslaufen.",
      "alt": "Laufband: 1 % Steigung, 15,2 km/h."
     },
     {
